@@ -8,22 +8,22 @@ This project is the final project for the DSC-456 Scientific Machine Learning & 
 
 * The CTC hosts a collection of datasets, second- and third-dimensional microscopy imaging of various cell from different organisms
 * The downloaded dataset is **Fluo-N2DH-GOWT1** and contains 2D microscopy of mice stem cells
- - `cell-tracking-research` is the project root
- - The dataset is located in `cell-tracking-research/data/raw/Fluo-N2DH-GOWT1`
+  - `cell-tracking-research` is the project root
+  - The dataset is located in `cell-tracking-research/data/raw/Fluo-N2DH-GOWT1`
 * The CTC's goal is to find/identify cells and track them across frames
 * CTC uses various metrics to determine success and performance of submissions and are defined below
- - **DET (Detection)**: 
-  * *Did the algorithm find the right cell(s)?*
-  * How many changes to the algorithm's cell list are needed to convert it to the reference list (correct)?
- - **SEG (Segmentation)**:
-  * *How well can the algorithm determine what pixels belong to each cell?*
-  * Measured with the Jaccard Index
- - **TRA (Tracking)**: 
-  * *Are cells identified and able to be followed from frame to frame?*
-  * Score for TRA is the cost to fix the algorithm tracking graph into the reference graph
- - **LNK (Linking)**:
-  * Similar to TRA, but assumes the cells were identified correctly
-  * Does not penalize detection mistakes
+  - **DET (Detection)**: 
+    * *Did the algorithm find the right cell(s)?*
+    * How many changes to the algorithm's cell list are needed to convert it to the reference list (correct)?
+  - **SEG (Segmentation)**:
+    * *How well can the algorithm determine what pixels belong to each cell?*
+    * Measured with the Jaccard Index
+  - **TRA (Tracking)**: 
+    * *Are cells identified and able to be followed from frame to frame?*
+    * Score for TRA is the cost to fix the algorithm tracking graph into the reference graph
+  - **LNK (Linking)**:
+    * Similar to TRA, but assumes the cells were identified correctly
+    * Does not penalize detection mistakes
 
 ## Repo Information
 

@@ -1,2 +1,7 @@
 # ignore data/raw directory for CTC
 data/raw/
+
+# ignore outputs for now
+outputs/
+
+.venv/

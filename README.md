@@ -29,9 +29,9 @@ This project is the final project for the DSC-456 Scientific Machine Learning & 
 
 * The original data from the CTC can be found [here](https://celltrackingchallenge.net/2d-datasets/)
 
-`data/processed` will contain configurations of the data processed for model training
-`notebooks` contains the initial data analysis after downloading from CTC and testing notebooks
-`outputs` will contain figures, images, and tables generated throughout the semester for this project
-`scripts` will contain `.sh` and `.py` scripts that are used for model testing/training/analysis
-`src` will contain source code used in model building, data preparation, and analysis tools
-`experiments` will contain various preprocessing configurations and model training configurations
+* `data/processed` will contain configurations of the data processed for model training
+* `notebooks` contains the initial data analysis after downloading from CTC and testing notebooks
+* `outputs` will contain figures, images, and tables generated throughout the semester for this project
+* `scripts` will contain `.sh` and `.py` scripts that are used for model testing/training/analysis
+* `src` will contain source code used in model building, data preparation, and analysis tools
+* `experiments` will contain various preprocessing configurations and model training configurations

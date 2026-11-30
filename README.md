@@ -8,8 +8,8 @@ This project is the final project for the DSC-456 Scientific Machine Learning & 
 
 * The CTC hosts a collection of datasets, second- and third-dimensional microscopy imaging of various cell from different organisms
 * The downloaded dataset is **Fluo-N2DH-GOWT1** and contains 2D microscopy of mice stem cells
-  - `cell-tracking-research` is the project root
-  - The dataset is located in `cell-tracking-research/data/raw/Fluo-N2DH-GOWT1`
+  - `cell-tracking` is the project root
+  - The dataset is located in `cell-tracking/data/raw/Fluo-N2DH-GOWT1`
 * The CTC's goal is to find/identify cells and track them across frames
 * CTC uses various metrics to determine success and performance of submissions and are defined below
   - **DET (Detection)**: 

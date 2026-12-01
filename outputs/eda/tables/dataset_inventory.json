@@ -1,0 +1,119 @@
+{
+    "root_directory": "C:\\Users\\astri\\projects\\cell-tracking\\data\\raw\\Fluo-N2DH-GOWT1",
+    "total_directories": 10,
+    "total_files": 788,
+    "file_types": [
+        ".tif",
+        ".txt"
+    ],
+    "directory_statistics": [
+        {
+            "directory": "01",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 24.673965454101562,
+            "mean_size (MB)": 0.26819527667501697,
+            "min_size (MB)": 0.24884796142578125,
+            "max_size (MB)": 0.2832050323486328
+        },
+        {
+            "directory": "01_ERR_SEG",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 4.901948928833008,
+            "mean_size (MB)": 0.05328205357427183,
+            "min_size (MB)": 0.0521697998046875,
+            "max_size (MB)": 0.054447174072265625
+        },
+        {
+            "directory": "01_GT\\SEG",
+            "file_type": ".tif",
+            "count": 30,
+            "total_size (MB)": 1.234018325805664,
+            "mean_size (MB)": 0.041133944193522134,
+            "min_size (MB)": 0.03826332092285156,
+            "max_size (MB)": 0.054073333740234375
+        },
+        {
+            "directory": "01_GT\\TRA",
+            "file_type": ".txt",
+            "count": 1,
+            "total_size (MB)": 0.0002956390380859375,
+            "mean_size (MB)": 0.0002956390380859375,
+            "min_size (MB)": 0.0002956390380859375,
+            "max_size (MB)": 0.0002956390380859375
+        },
+        {
+            "directory": "01_GT\\TRA",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 4.430791854858398,
+            "mean_size (MB)": 0.04816078103106955,
+            "min_size (MB)": 0.04720878601074219,
+            "max_size (MB)": 0.04921531677246094
+        },
+        {
+            "directory": "01_ST\\SEG",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 4.901948928833008,
+            "mean_size (MB)": 0.05328205357427183,
+            "min_size (MB)": 0.0521697998046875,
+            "max_size (MB)": 0.054447174072265625
+        },
+        {
+            "directory": "02",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 22.641849517822266,
+            "mean_size (MB)": 0.24610705997632898,
+            "min_size (MB)": 0.22271728515625,
+            "max_size (MB)": 0.2602577209472656
+        },
+        {
+            "directory": "02_ERR_SEG",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 5.1173095703125,
+            "mean_size (MB)": 0.05562293011209239,
+            "min_size (MB)": 0.053333282470703125,
+            "max_size (MB)": 0.05841636657714844
+        },
+        {
+            "directory": "02_GT\\SEG",
+            "file_type": ".tif",
+            "count": 20,
+            "total_size (MB)": 0.8533649444580078,
+            "mean_size (MB)": 0.04266824722290039,
+            "min_size (MB)": 0.03916358947753906,
+            "max_size (MB)": 0.05721282958984375
+        },
+        {
+            "directory": "02_GT\\TRA",
+            "file_type": ".txt",
+            "count": 1,
+            "total_size (MB)": 0.0006313323974609375,
+            "mean_size (MB)": 0.0006313323974609375,
+            "min_size (MB)": 0.0006313323974609375,
+            "max_size (MB)": 0.0006313323974609375
+        },
+        {
+            "directory": "02_GT\\TRA",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 4.569511413574219,
+            "mean_size (MB)": 0.0496686023214589,
+            "min_size (MB)": 0.04777717590332031,
+            "max_size (MB)": 0.05152130126953125
+        },
+        {
+            "directory": "02_ST\\SEG",
+            "file_type": ".tif",
+            "count": 92,
+            "total_size (MB)": 5.1173095703125,
+            "mean_size (MB)": 0.05562293011209239,
+            "min_size (MB)": 0.053333282470703125,
+            "max_size (MB)": 0.05841636657714844
+        }
+    ]
+}

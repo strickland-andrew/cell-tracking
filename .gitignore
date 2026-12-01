@@ -1,14 +1,9 @@
 # ignore data/raw directory for CTC
 data/
 
-# ignore outputs until EDA complete, contents finalized
-outputs/
-
 # ignore the created python virtual environment for this project.
 .venv/
 
 # ignore downloaded pdf and other docs from CTC
 docs/
 
-*.csv
-*.json

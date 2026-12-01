@@ -4,4 +4,5 @@ data/raw/
 # ignore outputs for now
 outputs/
 
+# ignore the created python virtual environment for this project.
 .venv/

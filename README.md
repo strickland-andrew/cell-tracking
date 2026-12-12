@@ -35,9 +35,3 @@ This project is the final project for the DSC-456 Scientific Machine Learning & 
 * `scripts` will contain `.sh` and `.py` scripts that are used for model testing/training/analysis
 * `src` will contain source code used in model building, data preparation, and analysis tools
 * `experiments` will contain various preprocessing configurations and model training configurations
-
-## Next Steps:
-1. Create `src/cell_tracking/data` to easily handle sequences and pair masks with their images.
-2. Setup experiment logging and tracking for baseline/CNN configs.
-3. Baseline testing against already existing algorithms.
-4. Preprocessing package in `src/cell_tracking/data/preprocessing`
